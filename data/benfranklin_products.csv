@@ -1,0 +1,17 @@
+sku,product,category,price,unit_cost,elasticity
+BEN-001,Cotton Yarn Skein,Yarn & Needlework,20.11,11.86,1.14
+BEN-002,Crochet Hook Set,Yarn & Needlework,7.16,3.16,1.91
+BEN-003,Embroidery Floss Pack,Yarn & Needlework,60.04,30.25,1.04
+BEN-004,Knitting Needles,Yarn & Needlework,14.89,7.63,1.17
+BEN-005,Acrylic Paint Set,Art Supplies,34.12,16.34,1.63
+BEN-006,Canvas 11x14,Art Supplies,87.35,41.78,0.99
+BEN-007,Watercolor Pad,Art Supplies,35.55,20.89,1.54
+BEN-008,Brush Set,Art Supplies,53.22,33.15,1.66
+BEN-009,Cardstock Pack,Paper & Party,86.59,38.06,1.13
+BEN-010,Scrapbook Album,Paper & Party,51.53,32.71,1.0
+BEN-011,Gift Wrap Roll,Paper & Party,68.32,37.87,0.83
+BEN-012,Party Decor Kit,Paper & Party,30.12,19.01,0.92
+BEN-013,Resin Starter Kit,Seasonal & DIY,10.5,6.47,1.18
+BEN-014,Floral Wire,Seasonal & DIY,68.05,33.74,1.13
+BEN-015,Craft Storage Box,Seasonal & DIY,66.28,29.83,1.37
+BEN-016,DIY Lei Kit,Seasonal & DIY,10.76,6.57,1.66

@@ -1,0 +1,17 @@
+sku,product,category,price,unit_cost,elasticity
+ACE-001,Adjustable Wrench,Hardware & Tools,22.62,11.99,1.25
+ACE-002,Drill Bit Set,Hardware & Tools,26.24,11.27,0.8
+ACE-003,Socket Set,Hardware & Tools,22.73,13.69,2.0
+ACE-004,Utility Knife,Hardware & Tools,53.44,26.57,1.63
+ACE-005,BBQ Tool Set,Outdoor Living,51.32,24.36,0.93
+ACE-006,Patio Lantern,Outdoor Living,6.56,4.3,1.32
+ACE-007,Outdoor Extension Cord,Outdoor Living,5.01,2.61,1.15
+ACE-008,Cooler,Outdoor Living,5.48,2.39,0.82
+ACE-009,Premium Paint Quart,Paint,25.8,13.31,0.87
+ACE-010,Paint Roller Kit,Paint,81.32,45.47,1.69
+ACE-011,Painter Tape,Paint,29.69,18.75,1.02
+ACE-012,Wood Stain,Paint,57.78,29.99,1.16
+ACE-013,Marine Rope,Automotive & Marine,57.5,30.72,1.75
+ACE-014,Battery Charger,Automotive & Marine,80.86,35.58,0.86
+ACE-015,Tire Inflator,Automotive & Marine,45.51,25.59,0.83
+ACE-016,Work Light,Automotive & Marine,25.59,14.03,0.78
